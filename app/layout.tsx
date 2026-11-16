@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   description: SITE.description,
   keywords: SITE.keywords,
   applicationName: SITE.name,
+  authors: [{ name: "Viz", url: "https://viztf.lol" }],
   openGraph: { type: "website", siteName: SITE.name, title: SITE.title, description: SITE.description, url: "/", locale: "en_IN" },
   twitter: { card: "summary_large_image", title: SITE.title, description: SITE.description },
   formatDetection: { telephone: false },

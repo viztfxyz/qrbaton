@@ -23,6 +23,8 @@ export async function generateMetadata({ searchParams }: { searchParams: Search 
 }
 
 /** Structured data for search engines: the app, plus the FAQ shown on the page. */
+const VIZ = { "@type": "Person", name: "Viz", url: "https://viztf.lol", "@id": "https://viztf.lol/#person" };
+
 function JsonLd() {
   const url = siteUrl();
   const data = [
@@ -35,6 +37,8 @@ function JsonLd() {
       applicationCategory: "FinanceApplication",
       operatingSystem: "Web, Android, iOS",
       offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+      author: VIZ,
+      creator: VIZ,
     },
     {
       "@context": "https://schema.org",

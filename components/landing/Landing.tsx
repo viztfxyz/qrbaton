@@ -125,7 +125,7 @@ export function Landing() {
                   GitHub
                 </a>
                 . Made by{" "}
-                <a href={SITE.author.url} target="_blank" rel="noopener" className="font-semibold text-ink hover:underline">
+                <a href={SITE.author.url} target="_blank" rel="me noopener" className="font-semibold text-ink hover:underline">
                   viztf.lol
                 </a>
                 .

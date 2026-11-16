@@ -174,5 +174,6 @@ Returns {"id","url","statusUrl","manageToken","expiresAt","payee"}. Send "url" t
 - Limit: ${CREATE_LIMIT} links per hour per IP.
 - ${SITE.name} never handles money. The payment happens in the payer's UPI app, which shows the real payee name.
 - Pages are noindex and not cached, but anyone with the link can see the order (including any delivery address).
+- Made by Viz (https://viztf.lol)
 `;
 }

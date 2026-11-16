@@ -2,6 +2,9 @@
   "name": "qrbaton",
   "private": true,
   "type": "module",
+  "author": { "name": "Viz", "url": "https://viztf.lol" },
+  "homepage": "https://qrbaton.vercel.app",
+  "repository": { "type": "git", "url": "git+https://github.com/viztfxyz/qrbaton.git" },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -118,6 +118,8 @@ bin/qrbaton-link qr.jpg            # -> pay link
 bin/qrbaton-link --json qr.png     # {"link","upi","pa","pn","am",...}
 ```
 
+Built by [Viz](https://viztf.lol).
+
 ## License
 
 MIT. Geist fonts in `assets/fonts` are under the SIL Open Font License.
