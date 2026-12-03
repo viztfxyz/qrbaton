@@ -2,9 +2,15 @@
   "name": "qrbaton",
   "private": true,
   "type": "module",
-  "author": { "name": "Viz", "url": "https://viztf.lol" },
+  "author": {
+    "name": "Viz",
+    "url": "https://viztf.lol"
+  },
   "homepage": "https://qrbaton.vercel.app",
-  "repository": { "type": "git", "url": "git+https://github.com/viztfxyz/qrbaton.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/viztfxyz/qrbaton.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -44,5 +50,6 @@
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3",
     "vitest": "^4.1.12"
-  }
+  },
+  "packageManager": "pnpm@12.15.0"
 }

@@ -104,9 +104,9 @@ Next.js (App Router) on Vercel, with Upstash Redis for sessions.
 | `CREATE_LIMIT_PER_HOUR` | Optional; anonymous links per IP per hour (default 60) |
 
 ```bash
-npm install
-npm run dev              # without Redis, dev keeps sessions in memory
-npm test && npm run build
+pnpm install
+pnpm run dev              # without Redis, dev keeps sessions in memory
+pnpm test && pnpm run build
 ```
 
 ### Offline helper: `bin/qrbaton-link`
